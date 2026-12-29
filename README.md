@@ -3,7 +3,7 @@
 A responsive food delivery website built with HTML5 and CSS3.
 
 ## About the Project
-This project was created to improve my front-end development skills by building a food delivery website with a more complex layout and multiple sections.
+This project was created to improve my front-end development skills by converting a pre-designed Figma layout into a responsive food delivery website using HTML5 and CSS3.
 
 ## Preview
 ![Website Preview](preview.png)
