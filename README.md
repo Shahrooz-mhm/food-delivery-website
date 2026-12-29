@@ -10,7 +10,7 @@ This project was created to improve my front-end development skills by convertin
 
 ## Live Demo
 
-[View Live Website](https://shahrooz-mhm.github.io/food-delivery-Website/)
+[View Live Website](https://shahrooz-mhm.github.io/food-delivery-website/)
 
 ## Technologies Used
 - HTML5
